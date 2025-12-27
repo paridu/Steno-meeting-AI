@@ -1,0 +1,7 @@
+{
+  "name": "Steno meeting AI",
+  "description": "A powerful meeting assistant that transcribes audio and generates structured summaries, action items, and key insights using Gemini 3.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
